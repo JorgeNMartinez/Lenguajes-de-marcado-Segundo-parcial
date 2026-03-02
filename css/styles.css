@@ -1,0 +1,384 @@
+html {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+    line-height: 1.6;
+}
+
+.ImagenLogo {
+    display: flex;
+    justify-content: center;
+    background-color: rgb(98, 37, 154);
+}
+
+#Titulos {
+    text-align: center;
+    font-family: cursive;
+    color: black;
+    font-size: calc(65px + 1.5vw);
+    background-color: rgb(98, 37, 154);
+    margin-top: 0px;
+}
+
+nav ul li {
+    background-color: rgb(214, 178, 248);
+    float: left;
+    list-style: none;
+    margin: 5px;
+}
+
+.Sesion {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+    grid-template-areas: "login";
+}
+
+#login {
+    justify-self: end;
+    align-self: center;
+    grid-area: login;
+}
+
+.SinBorde {
+    display: flex;
+    justify-content: center;
+    gap: 0;
+    overflow: hidden;
+}
+
+.SinBorde img {
+    max-width: 33.33%;
+    height: 414px;
+}
+
+#TextoCentradoTitulo {
+    text-align: center;
+    font-size: calc(30px + 1.5vw);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#TextoCentrado {
+    text-align: center;
+    font-size: 1.2vw;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    background-color: rgb(214, 178, 248);
+}
+
+.Mapa {
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 0.5fr 2.2fr;
+    grid-template-areas:
+        "titulo1 titulo1"
+        "imgSc texto";
+}
+
+.titulo1 {
+    grid-area: titulo1;
+    justify-self: center;
+    font-size: calc(20px + 1.5vw);
+    font-family: monospace;
+}
+
+.imgSc {
+    grid-area: imgSc;
+    justify-self: end;
+    align-self: start;
+}
+
+.imgSc img {
+    max-width: 100%;
+    height: auto;
+    min-width: 15%;
+}
+
+.texto {
+    grid-area: texto;
+    justify-self: start;
+    align-self: start;
+    font-size: 1vw;
+    border: 3px groove;
+    border-radius: 15px;
+    background-color: skyblue;
+    border-width: 3px 3px 3px 0px;
+}
+
+.container2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 0.3fr 1.7fr;
+    grid-template-areas:
+        "titulo2 titulo2"
+        "leyes imagen";
+}
+
+.titulo2 {
+    grid-area: titulo2;
+    justify-self: center;
+    align-self: end;
+    height: 150px;
+    font-size: calc(20px + 1.5vw);
+    font-family: monospace;
+}
+
+.leyes {
+    grid-area: leyes;
+    justify-self: end;
+    align-self: start;
+    font-size: 0.8vw;
+    font-family: Georgia, serif;
+    border: 3px groove;
+    border-radius: 15px;
+    border-width: 3px 0px 3px 3px;
+}
+
+.imagen {
+    grid-area: imagen;
+    justify-self: start;
+    align-self: start;
+    min-width: 100%;
+}
+
+.imagen img {
+    max-width: 100%;
+    height: auto;
+}
+
+.flex-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.QueEsScout {
+    font-family: monospace;
+    font-size: 1.5vw;
+    text-align: center;
+}
+
+.Video video {
+    max-width: 100%;
+    height: auto;
+}
+
+.Promesa {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 0.3fr 0.2fr 2fr;
+    grid-template-areas: "titulo3" "audio" "texto2";
+}
+
+.titulo3 {
+    grid-area: titulo3;
+    justify-self: center;
+    align-self: end;
+    font-family: monospace;
+    font-size: 1vw;
+}
+
+.audio {
+    grid-area: audio;
+    justify-self: center;
+}
+
+.texto2 {
+    grid-area: texto2;
+    justify-self: center;
+    align-self: start;
+    font-size: 1vw;
+    background-color: rgb(214, 178, 248);
+    border: 5px groove rgb(98, 37, 154);
+    border-radius: 25px;
+    border-width: 0px 5px 0px 5px;
+}
+
+.Remarcar {
+    text-decoration: underline;
+    color: rgb(98, 37, 154);
+    font-weight: bold;
+}
+
+.AlbumEditor {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+        "titulo titulo"
+        "img1 img2"
+        "Opciones1 Opciones2"
+        "img3 img4"
+        "Opciones3 Opciones4"
+        "img5 img6"
+        "Opciones5 Opciones6";
+    width: 90%;
+    margin: 20px auto;
+}
+
+.Mensaje {
+    text-align: center;
+    margin: 20px auto;
+    width: 80%;
+    font-weight: normal;
+    color: #333; 
+}
+
+.titulo {
+    grid-area: titulo;
+    justify-self: center;
+    align-self: end;
+    border: 5px groove rgb(98, 37, 154);
+    border-width: 5px 0px 0px 0px;
+    border-radius: 15px;
+}
+
+.titulo h2 {
+    font-family: cursive;
+    font-size: 5vw;
+    margin: 10px 0;
+}
+
+.titulo h1 {
+    font-family: cursive;
+}
+
+.img1 {
+    grid-area: img1;
+    background-color: orange;
+    justify-self: center;
+}
+
+.img2 {
+    grid-area: img2;
+    background-color: #F2C335;
+    justify-self: center;
+}
+
+.img3 {
+    grid-area: img3;
+    background-color: #37A652;
+    justify-self: center;
+}
+
+.img4 {
+    grid-area: img4;
+    background-color: #11A0D9;
+    justify-self: center;
+}
+
+.img5 {
+    grid-area: img5;
+    background-color: #BF0F1E;
+    justify-self: center;
+}
+
+.img6 {
+    grid-area: img6;
+    background-color: rgb(98, 37, 154);
+    justify-self: center;
+}
+
+.Opciones1,
+.Opciones2,
+.Opciones3,
+.Opciones4,
+.Opciones5,
+.Opciones6 {
+    justify-self: center;
+    text-align: center;
+}
+
+.Opciones1 h2,
+.Opciones2 h2,
+.Opciones3 h2,
+.Opciones4 h2,
+.Opciones5 h2,
+.Opciones6 h2 {
+    font-family: monospace;
+    font-size: 2vw;
+}
+
+.AlbumCompleto {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.album .seccion {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.album .seccion>div {
+    flex: 1;
+    min-width: 300px;
+    border: 2px groove rgb(98, 37, 154);
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.album img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    width: 100%;
+    clear: both;
+}
+
+.izquierda {
+    float: left;
+    color: white;
+}
+
+.derecha {
+    float: right;
+    color: white;
+}
+
+
+.album h2 {
+    text-align: center !important;
+    font-family: cursive;
+    font-size: 3rem;
+    color: rgb(98, 37, 154); 
+    margin-top: 30px;
+    margin-bottom: 20px;
+    width: 100%;
+    display: block;
+}
+
+
+.album h2::before {
+    content: "";
+    display: block;
+    width: 200px;
+    height: 4px;
+    background-color: rgb(98, 37, 154);
+    margin: 0 auto 10px auto;
+    border-radius: 2px;
+}
+
